@@ -1,0 +1,45 @@
+body{
+    font-family: sans-serif;
+    background-color: aquamarine;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    align-items: center;
+}
+.container{
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    width: 300px;
+}
+h2{
+    margin-bottom: 20px;
+    color:  rgb(47, 188, 132);
+}
+input[type="number"] {
+      padding: 10px;
+      width: 80%;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      font-size: 16px;
+}
+button{
+    background-color: rgb(47, 188, 132);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px ;
+}
+button:hover{
+    background-color: aquamarine;
+}
+p{
+    margin-top: 15px;
+    font-weight: bold;
+    color: black;
+}
